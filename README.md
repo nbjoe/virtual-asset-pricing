@@ -2,7 +2,13 @@
 
 [中文说明](README.zh-CN.md) · [Research manuscript in Chinese](paper/study-zh.pdf) · [Weekly price data](data/manifest.csv) · [Results](results)
 
-How do changes in trading rules affect the prices of virtual items? This undergraduate study examines CS2 items and cryptocurrency markets using weekly prices, event windows and drawdowns. The manuscript is a working paper.
+How do changes in trading rules affect the prices of virtual items? This undergraduate study examines CS2 items and cryptocurrency markets using weekly prices, event windows and drawdowns.
+
+## Why I’m sharing this project
+
+After finishing the first draft, I emailed a professor for advice on revising the paper and submitting it for publication. I never heard back, so I put the draft aside. When I picked it up again to prepare a submission, I found that someone else had already published a similar study. I decided to leave the paper unpublished and treat the project as a chance to learn how to do research.
+
+I learned a lot from cleaning the price data and checking the results repeatedly. I’m sharing the manuscript, data, code and results so that anyone interested can reproduce the analysis or take it further.
 
 ## A result to inspect
 
