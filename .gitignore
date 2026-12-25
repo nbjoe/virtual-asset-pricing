@@ -1,0 +1,9 @@
+output/
+.venv/
+__pycache__/
+*.pyc
+.env*
+*checkpoint*
+*.docx
+*.log
+.DS_Store
